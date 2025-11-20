@@ -1,0 +1,8 @@
+flask
+flask-cors
+requests
+python-dotenv
+openai
+requests
+python-dotenv
+python-docx
